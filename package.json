@@ -1,0 +1,17 @@
+{
+  "name": "paul-bot",
+  "version": "1.0.0",
+  "description": "Paul Bot - autorole Discord bot",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.21.0",
+    "dotenv": "^17.2.1"
+  }
+}
